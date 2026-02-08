@@ -1,0 +1,40 @@
+web_data_collector/
+├── .env
+├── cd
+├── docker-compose
+├── docker-compose.yml
+├── scraper-1
+├── analytics/
+│   ├── src/
+│   │   ├── __init__.py
+│   │   └── dashboard.py
+│   ├── Dockerfile
+│   └── requirements.txt
+├── database/
+│   ├── Dockerfile
+│   └── init.sql
+└── scraper/
+    ├── src/
+    │   ├── __init__.py
+    │   ├── main.py
+    │   ├── russia_network_stats.py
+    │   ├── test_urls_50.py
+    │   ├── test_urls_100.py
+    │   ├── test_urls_250.py
+    │   ├── test_urls_500.py
+    │   ├── test_urls_1000.py
+    │   ├── __pycache__/
+    │   ├── data/
+    │   ├── modules/
+    │   │   ├── __init__.py
+    │   │   ├── active_learning.py
+    │   │   ├── deep_eope_validator.py
+    │   │   ├── ontology_loader.py
+    │   │   ├── post_validator.py
+    │   │   ├── pre_validator.py
+    │   │   ├── scraper.py
+    │   │   └── transfer_learning.py
+    │   └── utils/
+    │       └── helpers.py
+    ├── Dockerfile
+    └── requirements.txt
